@@ -46,3 +46,4 @@ use the editor.
 
 ## Playback lifecycle
 - Keep playback intent, request invalidation, buffering events, and shuffle history in the shared audio provider; this prevents stale play failures from interrupting a newer song and preserves controls across navigation.
+- Keep collapse and volume-popup state in the global player presentation, separate from audio lifecycle; hiding controls must not stop or reload playback.

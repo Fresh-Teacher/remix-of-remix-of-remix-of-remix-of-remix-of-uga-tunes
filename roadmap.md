@@ -20,3 +20,8 @@ Scope notes: automatic site capture was unavailable. Source accounts, likes, ran
 - [x] Add dismiss-and-stop and loading/buffering feedback.
 - [x] Repair and test playback, queue, shuffle, repeat, seek, and volume controls.
 - [x] Verify real playback and the controls on desktop and a 360px phone.
+
+# Collapsible player and volume controls
+- [ ] Add collapse/restore above phone navigation without interrupting music.
+- [ ] Show Repeat 1 and a percentage volume popup with loudness bars.
+- [ ] Test controls and verify real playback on desktop and phones.

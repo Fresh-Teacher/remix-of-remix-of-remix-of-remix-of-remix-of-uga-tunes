@@ -1,11 +1,17 @@
-import { act, cleanup, fireEvent, renderHook } from '@testing-library/react';
+import { act, cleanup, fireEvent, renderHook, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { MusicPlayerProvider, useMusicPlayer, type MusicTrack } from '@/components/music/MusicPlayerProvider';
+import { MusicPlayerProvider, GlobalMusicPlayer, useMusicPlayer, volumeLevel, type MusicTrack } from '@/components/music/MusicPlayerProvider';
+
+vi.mock('@tanstack/react-router', () => ({ Link: ({ children }: { children: React.ReactNode }) => <span>{children}</span> }));
 
 const first: MusicTrack = { id: '1', artistId: 'artist', artist: 'Artist', title: 'First', audioUrl: '/first.mp3', cover: '' };
 const second: MusicTrack = { ...first, id: '2', title: 'Second', audioUrl: '/second.mp3' };
 const third: MusicTrack = { ...first, id: '3', title: 'Third', audioUrl: '/third.mp3' };
 const tracks = [first, second, third];
+function PlayerHarness() {
+ const p = useMusicPlayer();
+ return <><button onClick={() => p.playTrack(first, tracks)}>Start test track</button><GlobalMusicPlayer /></>;
+}
 function setup() {
  const hook = renderHook(() => useMusicPlayer(), { wrapper: MusicPlayerProvider });
  const audio = document.querySelector('audio');
@@ -30,6 +36,41 @@ beforeEach(() => {
 afterEach(async () => { await act(async () => {}); cleanup(); vi.restoreAllMocks(); });
 
 describe('Shared music player', () => {
+ it('keeps the audio source and playback position when collapsed and restored', async () => {
+  render(<MusicPlayerProvider><PlayerHarness /></MusicPlayerProvider>);
+  await act(async () => fireEvent.click(screen.getByRole('button', { name: 'Start test track' })));
+  const audio = document.querySelector('audio');
+  if (!audio) throw new Error('Audio missing');
+  audio.currentTime = 23;
+  const playCalls = vi.mocked(audio.play).mock.calls.length;
+  fireEvent.click(screen.getByRole('button', { name: 'Collapse player' }));
+  expect(audio.paused).toBe(false);
+  expect(audio.getAttribute('src')).toBe('/first.mp3');
+  fireEvent.click(screen.getByRole('button', { name: 'Expand music player' }));
+  expect(audio.currentTime).toBe(23);
+  expect(audio.play).toHaveBeenCalledTimes(playCalls);
+ });
+ it('opens volume adjustment without muting and sets the requested percentage', async () => {
+  render(<MusicPlayerProvider><PlayerHarness /></MusicPlayerProvider>);
+  await act(async () => fireEvent.click(screen.getByRole('button', { name: 'Start test track' })));
+  const audio = document.querySelector('audio');
+  if (!audio) throw new Error('Audio missing');
+  fireEvent.click(screen.getByRole('button', { name: 'Adjust volume' }));
+  expect(audio.volume).toBe(.8);
+  fireEvent.change(screen.getByRole('slider', { name: 'Volume' }), { target: { value: '35' } });
+  expect(audio.volume).toBe(.35);
+  expect(audio.paused).toBe(false);
+  fireEvent.change(screen.getByRole('slider', { name: 'Volume' }), { target: { value: '0' } });
+  expect(audio.volume).toBe(0);
+ });
+ it('uses three loudness bars at 100 percent', () => { expect(volumeLevel(1)).toBe(3); });
+ it('uses two loudness bars above 50 and below 100 percent', () => {
+  expect(volumeLevel(.51)).toBe(2); expect(volumeLevel(.9)).toBe(2); expect(volumeLevel(.99)).toBe(2);
+ });
+ it('uses one loudness bar for audible volume up to 50 percent', () => {
+  expect(volumeLevel(.01)).toBe(1); expect(volumeLevel(.1)).toBe(1); expect(volumeLevel(.5)).toBe(1);
+ });
+ it('uses the muted level at zero percent', () => { expect(volumeLevel(0)).toBe(0); });
  it('reports loading until playback starts, and buffering until playback resumes', async () => {
   const { result, audio } = setup();
   Object.defineProperty(audio, 'readyState', { configurable: true, value: 2 });

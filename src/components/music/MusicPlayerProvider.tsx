@@ -1,7 +1,8 @@
 import { createContext, useContext, useRef, useState, useEffect, useCallback, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { Play, Pause, SkipBack, SkipForward, Volume2, VolumeX, ListMusic, X, Shuffle, Repeat, LoaderCircle } from 'lucide-react';
+import { Play, Pause, SkipBack, SkipForward, VolumeX, ListMusic, X, Shuffle, Repeat, Repeat1, LoaderCircle, ChevronDown, AudioLines } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Popover, PopoverTrigger, PopoverContent } from '@/components/ui/popover';
 import type { MusicTrack } from '@/lib/music/types';
 export type { MusicTrack };
 interface Player {
@@ -153,13 +154,32 @@ export function MusicPlayerProvider({ children }: { children: ReactNode }) {
  </Context.Provider>;
 }
 function clock(value: number) { return Number.isFinite(value) ? `${Math.floor(value / 60)}:${String(Math.floor(value % 60)).padStart(2, '0')}` : '0:00'; }
+export function volumeLevel(volume: number): 0 | 1 | 2 | 3 {
+ if (volume <= 0) return 0;
+ if (volume <= .5) return 1;
+ return volume < 1 ? 2 : 3;
+}
+function VolumeIcon({ volume }: { volume: number }) {
+ const level = volumeLevel(volume);
+ if (!level) return <VolumeX />;
+ return <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+  <path d="M9 5 4 9H1v6h3l5 4Z" />
+  <path d="M13 10v4" />
+  {level >= 2 && <path d="M17 7v10" />}
+  {level >= 3 && <path d="M21 4v16" />}
+ </svg>;
+}
 export function GlobalMusicPlayer() {
  const p = useMusicPlayer();
  const [open, setOpen] = useState(false);
- const [oldVolume, setOldVolume] = useState(.8);
+ const [collapsed, setCollapsed] = useState(false);
+ const [volumeOpen, setVolumeOpen] = useState(false);
  const track = p.currentTrack;
- useEffect(() => { if (!track) setOpen(false); }, [track]);
+ useEffect(() => { if (!track) { setOpen(false); setCollapsed(false); setVolumeOpen(false); } }, [track]);
  if (!track) return null;
+ if (collapsed) return <Button size="icon" className="player-floating rounded-full" aria-label="Expand music player" title={`Open player: ${track.title}`} onClick={() => setCollapsed(false)}>
+  {p.isLoading ? <LoaderCircle className="motion-safe:animate-spin" /> : <AudioLines />}
+ </Button>;
  return <>
   <section className="player" aria-label="Music player">
    <div className="player-inner">
@@ -180,7 +200,7 @@ export function GlobalMusicPlayer() {
        {p.isLoading ? <LoaderCircle className="motion-safe:animate-spin" /> : p.isPlaying ? <Pause fill="currentColor" /> : <Play fill="currentColor" />}
       </Button>
       <Button variant="ghost" size="icon" title="Next song" aria-label="Next song" onClick={p.next}><SkipForward /></Button>
-      <Button variant="ghost" size="icon" className={p.repeat ? 'text-primary' : ''} title="Repeat song" aria-label="Repeat song" aria-pressed={p.repeat} onClick={() => p.setRepeat(!p.repeat)}><Repeat /></Button>
+      <Button variant="ghost" size="icon" className={p.repeat ? 'text-primary' : ''} title={p.repeat ? 'Repeat one song: on' : 'Repeat one song: off'} aria-label="Repeat song" aria-pressed={p.repeat} onClick={() => p.setRepeat(!p.repeat)}>{p.repeat ? <Repeat1 /> : <Repeat />}</Button>
      </div>
      <div className="mt-2 flex items-center gap-3 text-[10px] text-muted-foreground">
       <span className="w-8 shrink-0 text-right">{clock(p.time)}</span>
@@ -190,8 +210,14 @@ export function GlobalMusicPlayer() {
     </div>
     <div className="player-tools flex items-center justify-end gap-1">
      <Button variant="ghost" size="icon" aria-label="Queue" title="Queue" aria-expanded={open} onClick={() => setOpen(!open)}><ListMusic /></Button>
-     <Button variant="ghost" size="icon" title={p.volume ? 'Mute' : 'Unmute'} aria-label={p.volume ? 'Mute' : 'Unmute'} onClick={() => { if (p.volume) { setOldVolume(p.volume); p.setVolume(0); } else p.setVolume(oldVolume); }}>{p.volume ? <Volume2 /> : <VolumeX />}</Button>
-     <input aria-label="Volume" type="range" min="0" max="1" step=".01" value={p.volume} onChange={event => p.setVolume(Number(event.target.value))} className="hidden h-1 w-20 md:block" />
+     <Popover open={volumeOpen} onOpenChange={setVolumeOpen}>
+      <PopoverTrigger asChild><Button variant="ghost" size="icon" title={`Adjust volume: ${Math.round(p.volume * 100)}%`} aria-label="Adjust volume"><VolumeIcon volume={p.volume} /></Button></PopoverTrigger>
+      <PopoverContent side="top" align="end" sideOffset={12} className="w-56" aria-label="Volume controls">
+       <div className="mb-3 flex items-center justify-between text-sm"><label htmlFor="player-volume">Volume</label><output htmlFor="player-volume" className="text-muted-foreground">{Math.round(p.volume * 100)}%</output></div>
+       <input id="player-volume" aria-label="Volume" aria-valuetext={`${Math.round(p.volume * 100)} percent`} type="range" min="0" max="100" step="1" value={Math.round(p.volume * 100)} onChange={event => p.setVolume(Number(event.target.value) / 100)} className="h-6 w-full" />
+      </PopoverContent>
+     </Popover>
+     <Button variant="ghost" size="icon" aria-label="Collapse player" title="Collapse player" onClick={() => { setOpen(false); setVolumeOpen(false); setCollapsed(true); }}><ChevronDown /></Button>
      <Button variant="ghost" size="icon" aria-label="Close player" title="Close player" onClick={() => { setOpen(false); p.close(); }}><X /></Button>
     </div>
    </div>

@@ -14,4 +14,9 @@ Scope notes: automatic site capture was unavailable. Source accounts, likes, ran
 
 # Square-fit carousel artwork
 - [x] Fit artwork in square areas on desktop and phones without cropping or side bars.
-- [ ] Verify photo dimensions and slideshow navigation on desktop and phones.
+- [x] Verify photo dimensions and slideshow navigation on desktop and phones.
+
+# Player repairs
+- [x] Add dismiss-and-stop and loading/buffering feedback.
+- [x] Repair and test playback, queue, shuffle, repeat, seek, and volume controls.
+- [x] Verify real playback and the controls on desktop and a 360px phone.

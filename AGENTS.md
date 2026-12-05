@@ -43,3 +43,6 @@ use the editor.
 
 - Recreate reference-site presentation over existing catalog queries and the shared audio provider rather than importing foreign data or authentication; this preserves bounded loading and uninterrupted playback.
 - Use the existing Embla library through the featured-carousel hook for looping and drag navigation, keeping presentation in the home route; this avoids fragile scroll-offset calculations and centralizes interaction-aware autoplay.
+
+## Playback lifecycle
+- Keep playback intent, request invalidation, buffering events, and shuffle history in the shared audio provider; this prevents stale play failures from interrupting a newer song and preserves controls across navigation.

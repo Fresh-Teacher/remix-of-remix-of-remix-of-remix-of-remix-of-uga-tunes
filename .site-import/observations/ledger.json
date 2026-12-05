@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "pages": [
+    "/",
+    "/discover",
+    "/top10",
+    "/artists",
+    "/genres/kadongo-kamu"
+  ],
+  "verified": [
+    "desktop and phone main sections and scrolling",
+    "navigation paths remain on preview origin",
+    "horizontal homepage carousel scrolling",
+    "all four discovery tab views",
+    "like popup opening and Escape dismissal on discover, top10 and genre",
+    "song options popup contents",
+    "one additional captured page of artists"
+  ],
+  "remaining": [
+    {
+      "route": "/",
+      "layouts": [
+        "desktop",
+        "phone"
+      ],
+      "item": "empty artwork",
+      "reason": "Some source image elements were captured with empty addresses; no corresponding downloadable artwork could be identified."
+    },
+    {
+      "routes": [
+        "/",
+        "/discover",
+        "/top10",
+        "/genres/kadongo-kamu"
+      ],
+      "layouts": [
+        "desktop",
+        "phone"
+      ],
+      "item": "playback, queue actions and player controls",
+      "reason": "Rendered website capture does not contain the source audio engine or media URLs; option menus open but Play and Add to queue actions remain inactive."
+    },
+    {
+      "routes": [
+        "/artists",
+        "/genres/kadongo-kamu",
+        "/discover"
+      ],
+      "item": "continued pagination",
+      "reason": "Only captured additional artist and genre results are available; discovery Load more and further server-driven pages are not connected."
+    },
+    {
+      "routes": [
+        "/search",
+        "/buzz",
+        "/account/login",
+        "/account/register",
+        "/songs/*",
+        "/albums/*",
+        "artist profile URLs",
+        "footer URLs"
+      ],
+      "item": "unimported destination pages",
+      "reason": "Outside the initial five-page capture; links preserve source paths and query strings."
+    },
+    {
+      "routes": [
+        "/",
+        "/discover",
+        "/top10",
+        "/genres/kadongo-kamu"
+      ],
+      "item": "popup next steps and mobile expanded player",
+      "reason": "Sign-in destinations were recorded but account pages and full player are not imported."
+    }
+  ],
+  "motion": "Native scrolling preserved; no static video/canvas fallback introduced; source autoplay/player motion not recreated."
+}

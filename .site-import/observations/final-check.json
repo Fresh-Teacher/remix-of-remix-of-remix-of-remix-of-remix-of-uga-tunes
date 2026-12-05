@@ -1,0 +1,235 @@
+[
+  {
+    "route": "/",
+    "viewport": 1440,
+    "errors": [],
+    "brokenVisibleImages": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "scrollY": 3898
+  },
+  {
+    "route": "/discover",
+    "viewport": 1440,
+    "errors": [],
+    "tabs": {
+      "Recently added": {
+        "count": 1,
+        "text": "DREAMS _OCTIN SMITH FT KERONZ PRO\nKeronz Pro 256\n2:40\nWe Rolling\n2k Bennet\n4:39\nNTOBYA _BOWZEL FT KERONZ PRO\nKeronz Pro 256\n2:44\nLove - Lucky Starr Of"
+      },
+      "Featured": {
+        "count": 1,
+        "text": "Nzalina Ft Kapeke, Spice Diana, Winnie Nwagi & Dax Vibez\nFeffe Bussi\n4:05\nWith You Ft Ceaserous\nPresh Muzic\n2:53\nPlay Rewind\nCeaserous\u00a0Music\n3:33\nAt M"
+      },
+      "Albums": {
+        "count": 1,
+        "text": "Olugendo Lwe Masaka\n\nMatia Luyima\n\nSsi Ddogo\n\nCatherine Kusasira \u00b7 2025\n\nEkibanja Kya Lakeeri\n\nMatia Luyima\n\nFreestyled\n\nTufizzy Music\n\nBanka\n\nKizito "
+      },
+      "Trending": {
+        "count": 1,
+        "text": "Am Okay Ft Black Shuga\nLaty Wizy\n3:12\nAkello Ft Siima\nAkisa\n3:20\nEbyadala\nJose Chameleone\n3:25\nMpulunguse\nDiana Nalubega\n3:23\nTuvimbe\nKid Fox\n3:17\nRun"
+      }
+    },
+    "brokenVisibleImages": [],
+    "scrollY": 618
+  },
+  {
+    "route": "/top10",
+    "viewport": 1440,
+    "errors": [],
+    "brokenVisibleImages": [
+      ""
+    ],
+    "scrollY": 290
+  },
+  {
+    "route": "/artists",
+    "viewport": 1440,
+    "errors": [],
+    "loading": [
+      25,
+      49
+    ],
+    "brokenVisibleImages": [],
+    "scrollY": 1610
+  },
+  {
+    "route": "/genres/kadongo-kamu",
+    "viewport": 1440,
+    "errors": [],
+    "brokenVisibleImages": [],
+    "scrollY": 1038
+  },
+  {
+    "route": "/",
+    "viewport": 390,
+    "errors": [],
+    "brokenVisibleImages": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "scrollY": 3416
+  },
+  {
+    "route": "/discover",
+    "viewport": 390,
+    "errors": [],
+    "tabs": {
+      "Recently added": {
+        "count": 1,
+        "text": "DREAMS _OCTIN SMITH FT KERONZ PRO\nKeronz Pro 256\nWe Rolling\n2k Bennet\nNTOBYA _BOWZEL FT KERONZ PRO\nKeronz Pro 256\nLove - Lucky Starr Official Audio\nLu"
+      },
+      "Featured": {
+        "count": 1,
+        "text": "Nzalina Ft Kapeke, Spice Diana, Winnie Nwagi & Dax Vibez\nFeffe Bussi\nWith You Ft Ceaserous\nPresh Muzic\nPlay Rewind\nCeaserous\u00a0Music\nAt My Door\nDax Vibe"
+      },
+      "Albums": {
+        "count": 1,
+        "text": "Olugendo Lwe Masaka\n\nMatia Luyima\n\nSsi Ddogo\n\nCatherine Kusasira \u00b7 2025\n\nEkibanja Kya Lakeeri\n\nMatia Luyima\n\nFreestyled\n\nTufizzy Music\n\nBanka\n\nKizito "
+      },
+      "Trending": {
+        "count": 1,
+        "text": "Am Okay Ft Black Shuga\nLaty Wizy\nAkello Ft Siima\nAkisa\nEbyadala\nJose Chameleone\nMpulunguse\nDiana Nalubega\nTuvimbe\nKid Fox\nRunway\nReal Homie Quan\nSija "
+      }
+    },
+    "brokenVisibleImages": [],
+    "scrollY": 1701
+  },
+  {
+    "route": "/top10",
+    "viewport": 390,
+    "errors": [],
+    "brokenVisibleImages": [],
+    "scrollY": 1337
+  },
+  {
+    "route": "/artists",
+    "viewport": 390,
+    "errors": [],
+    "loading": [
+      25,
+      49
+    ],
+    "brokenVisibleImages": [],
+    "scrollY": 5460
+  },
+  {
+    "route": "/genres/kadongo-kamu",
+    "viewport": 390,
+    "errors": [],
+    "brokenVisibleImages": [],
+    "scrollY": 1125
+  }
+]

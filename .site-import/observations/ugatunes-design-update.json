@@ -1,0 +1,76 @@
+{
+  "method": "Browser-observed design recreation; site_import tool unavailable",
+  "source": "https://ugatunes.com",
+  "permission": "User explicitly confirmed permission to copy",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 360,
+      "height": 575
+    }
+  ],
+  "sourcePages": [
+    "/",
+    "/artists",
+    "/search",
+    "/discover",
+    "/feffebussimusic",
+    "/songs/UfTsPxW1Jni"
+  ],
+  "sourceStyle": {
+    "font": "Montserrat",
+    "background": "#141317",
+    "primary": "#c02afe",
+    "chrome": "#1a1b22"
+  },
+  "controls": [
+    {
+      "control": "Home artwork carousel",
+      "preview": "passed; dot 2 moved rail 623 pixels",
+      "source": "Artwork slides and pagination observed; automatic motion unverified"
+    },
+    {
+      "control": "Phone navigation",
+      "preview": "passed; Home returns to artwork shelves",
+      "source": "Home, Search, Artists, Discover observed"
+    },
+    {
+      "control": "Artist search and profile",
+      "preview": "passed; Sheebah search opens real profile",
+      "source": "Profiles and song list observed"
+    },
+    {
+      "control": "Play all",
+      "preview": "passed; audio advanced to 5.77 seconds, no media error",
+      "source": "Play control observed; source streaming unverified"
+    },
+    {
+      "control": "Artist alphabet",
+      "preview": "passed; E page loads 48 real artists",
+      "source": "Adaptation preserving existing bounded directory"
+    },
+    {
+      "control": "Phone play queue",
+      "preview": "passed; 141 songs and close button visible; opening and closing verified"
+    },
+    {
+      "control": "Playback across navigation and pause",
+      "preview": "passed; time 3.46 seconds after artist to song to home navigation; pause returned true"
+    }
+  ],
+  "notImported": [
+    "Source accounts/sign-in, likes, play-count rankings, Buzz, distribution, legal pages, albums and editorial genre shelves: not part of existing catalog capabilities; no invented data or copied policies"
+  ],
+  "unverifiedSourceInteractions": [
+    "nested song menus",
+    "source login-only popups",
+    "source player queue",
+    "carousel automatic motion"
+  ],
+  "screenshots": "/tmp/browser/ugatunes/",
+  "assets": "Existing catalog audio and images retained; no foreign catalog imported",
+  "browserNotes": "Full-page navigation script reported React recovered concurrent-render errors; clean direct-page and client-navigation retests emitted no errors."
+}

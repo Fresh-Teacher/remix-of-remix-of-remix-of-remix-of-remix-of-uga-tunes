@@ -1,0 +1,754 @@
+[
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 1440,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Discover",
+        "href": "/discover"
+      },
+      {
+        "text": "Top 10",
+        "href": "/top10"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Kadongo Kamu",
+        "href": "/genres/kadongo-kamu"
+      },
+      {
+        "text": "Buzz",
+        "href": "/buzz"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 1440,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 1440,
+    "trigger": "carousel",
+    "scroll_position": 0,
+    "observed": 615,
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 1440,
+    "trigger": "play",
+    "scroll_position": 0,
+    "observed": {
+      "first": [],
+      "second": [],
+      "dock": "Tell a friend\nFeffe Bussi\nTap play to start listening.\n0:00\n2:52"
+    },
+    "status": "blocked: no advancing playback",
+    "pause": 0
+  },
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 1440,
+    "trigger": "more",
+    "scroll_position": 0,
+    "observed": "Play\nAdd to queue",
+    "status": "passed",
+    "next_links": [],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 1440,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Discover",
+        "href": "/discover"
+      },
+      {
+        "text": "Top 10",
+        "href": "/top10"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Kadongo Kamu",
+        "href": "/genres/kadongo-kamu"
+      },
+      {
+        "text": "Buzz",
+        "href": "/buzz"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 1440,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login?__rdr=%2Fdiscover",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 1440,
+    "trigger": "tab",
+    "scroll_position": 0,
+    "observed": "DREAMS _OCTIN SMITH FT KERONZ PRO\nKeronz Pro 256\n2:40\nWe Rolling\n2k Bennet\n4:39\nNTOBYA _BOWZEL FT KERONZ PRO\nKeronz Pro 256\n2:44\nLove - Lucky Starr Official Audio\nLucky Starr\n3:21\nKamar Ne By King Me D'vybe Ft Bad Zilla\nKing Me D'vybe\n2:54\nBin Ilara By King Me D'vybe Ft Rapper Kid\nKing Me D'vybe\n2:59\nWek Ebed Ann By King Me D'vybe Ft Whistle Kid\nKing Me D'vybe\n2:53\nAcopu Ngo By King Me D'vybe\nKing Me D'vybe\n2:32\nWeka Gira By King Me D'vybe Ft Charry Cool\nKing Me D'vybe\n2:33\nCome Over (Bin Doo) By King Me D'vybe Ft Rapper Kid XBig Ragz\nKing Me D'vybe\n3:48\nKwo Loyo By King Me D'vybe Ft Pop J\nKing Me D'vybe\n3:11\nPimar By King Me D'vybe\nKing Me D'vybe\n2:40\nCold Drill\n2k Bennet\n2:17\nSlide\n2k Bennet\n3:24\nKuma Bed Se\nKing Me D'vybe\n3:12\nStyle Pa Myel By King Me D'vybe\nKing Me D'vybe\n2:46\nBinji\nChris Meddy Official\n3:17\nDaily\nBig Ragz\n3:20\nKAMPALA\nLitton Zama\n2:46\nLady Cardiardi B\nOmukama Salica\n2:47\nIkkokere\nRinigedi\n4:30\nSENTE\nLitton Zama\n2:29\nNdyeeno\nRiyo J\n3:53\nSome More\nDan Flavour\n3:00\nRemedy\nEyran Music\n3:04\nLoad more",
+    "selected": "true",
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 1440,
+    "trigger": "play",
+    "scroll_position": 0,
+    "observed": {
+      "first": [],
+      "second": [],
+      "dock": ""
+    },
+    "status": "blocked: no advancing playback",
+    "pause": 0
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 1440,
+    "trigger": "like",
+    "scroll_position": 0,
+    "observed": "Sign in to like songs\n\nSongs you like are saved to your Favorites, so you can find them again on any device.\n\nSign in\nCreate an account\nClose",
+    "status": "passed",
+    "next_links": [
+      {
+        "text": "Sign in",
+        "href": "/account/login?__rdr=%2Fdiscover"
+      },
+      {
+        "text": "Create an account",
+        "href": "/account/register?__rdr=%2Fdiscover"
+      }
+    ],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 1440,
+    "trigger": "more",
+    "scroll_position": 0,
+    "observed": "Play\nAdd to queue",
+    "status": "passed",
+    "next_links": [],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 1440,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Discover",
+        "href": "/discover"
+      },
+      {
+        "text": "Top 10",
+        "href": "/top10"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Kadongo Kamu",
+        "href": "/genres/kadongo-kamu"
+      },
+      {
+        "text": "Buzz",
+        "href": "/buzz"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 1440,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login?__rdr=%2Ftop10",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 1440,
+    "trigger": "play",
+    "scroll_position": 0,
+    "observed": {
+      "first": [],
+      "second": [],
+      "dock": ""
+    },
+    "status": "blocked: no advancing playback",
+    "pause": 0
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 1440,
+    "trigger": "like",
+    "scroll_position": 0,
+    "observed": "Sign in to like songs\n\nSongs you like are saved to your Favorites, so you can find them again on any device.\n\nSign in\nCreate an account\nClose",
+    "status": "passed",
+    "next_links": [
+      {
+        "text": "Sign in",
+        "href": "/account/login?__rdr=%2Ftop10"
+      },
+      {
+        "text": "Create an account",
+        "href": "/account/register?__rdr=%2Ftop10"
+      }
+    ],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 1440,
+    "trigger": "more",
+    "scroll_position": 0,
+    "observed": "Play\nAdd to queue",
+    "status": "passed",
+    "next_links": [],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/artists",
+    "width": 1440,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Discover",
+        "href": "/discover"
+      },
+      {
+        "text": "Top 10",
+        "href": "/top10"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Kadongo Kamu",
+        "href": "/genres/kadongo-kamu"
+      },
+      {
+        "text": "Buzz",
+        "href": "/buzz"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/artists",
+    "width": 1440,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login?__rdr=%2Fartists",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/artists",
+    "width": 1440,
+    "trigger": "load",
+    "scroll_position": 0,
+    "observed": {
+      "before": 25,
+      "after": 71
+    },
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 1440,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Discover",
+        "href": "/discover"
+      },
+      {
+        "text": "Top 10",
+        "href": "/top10"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Kadongo Kamu",
+        "href": "/genres/kadongo-kamu"
+      },
+      {
+        "text": "Buzz",
+        "href": "/buzz"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 1440,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login?__rdr=%2Fgenres%2Fkadongo-kamu",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 1440,
+    "trigger": "play",
+    "scroll_position": 0,
+    "observed": {
+      "first": [],
+      "second": [],
+      "dock": ""
+    },
+    "status": "blocked: no advancing playback",
+    "pause": 0
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 1440,
+    "trigger": "like",
+    "scroll_position": 0,
+    "observed": "Sign in to like songs\n\nSongs you like are saved to your Favorites, so you can find them again on any device.\n\nSign in\nCreate an account\nClose",
+    "status": "passed",
+    "next_links": [
+      {
+        "text": "Sign in",
+        "href": "/account/login?__rdr=%2Fgenres%2Fkadongo-kamu"
+      },
+      {
+        "text": "Create an account",
+        "href": "/account/register?__rdr=%2Fgenres%2Fkadongo-kamu"
+      }
+    ],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 1440,
+    "trigger": "more",
+    "scroll_position": 0,
+    "observed": "Play\nAdd to queue",
+    "status": "passed",
+    "next_links": [],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 390,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Search",
+        "href": "/search"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Discover",
+        "href": "/discover"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 390,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 390,
+    "trigger": "carousel",
+    "scroll_position": 0,
+    "observed": 662,
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 390,
+    "trigger": "play",
+    "scroll_position": 0,
+    "observed": {
+      "first": [],
+      "second": [],
+      "dock": "Open player:\nTell a friend\nTap play to start listening."
+    },
+    "status": "blocked: no advancing playback",
+    "pause": 0
+  },
+  {
+    "site": "preview",
+    "route": "/",
+    "width": 390,
+    "trigger": "more",
+    "scroll_position": 0,
+    "observed": "Play\nAdd to queue",
+    "status": "passed",
+    "next_links": [],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 390,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Search",
+        "href": "/search"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Discover",
+        "href": "/discover"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 390,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login?__rdr=%2Fdiscover",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 390,
+    "trigger": "tab",
+    "scroll_position": 0,
+    "observed": "DREAMS _OCTIN SMITH FT KERONZ PRO\nKeronz Pro 256\nWe Rolling\n2k Bennet\nNTOBYA _BOWZEL FT KERONZ PRO\nKeronz Pro 256\nLove - Lucky Starr Official Audio\nLucky Starr\nKamar Ne By King Me D'vybe Ft Bad Zilla\nKing Me D'vybe\nBin Ilara By King Me D'vybe Ft Rapper Kid\nKing Me D'vybe\nWek Ebed Ann By King Me D'vybe Ft Whistle Kid\nKing Me D'vybe\nAcopu Ngo By King Me D'vybe\nKing Me D'vybe\nWeka Gira By King Me D'vybe Ft Charry Cool\nKing Me D'vybe\nCome Over (Bin Doo) By King Me D'vybe Ft Rapper Kid XBig Ragz\nKing Me D'vybe\nKwo Loyo By King Me D'vybe Ft Pop J\nKing Me D'vybe\nPimar By King Me D'vybe\nKing Me D'vybe\nCold Drill\n2k Bennet\nSlide\n2k Bennet\nKuma Bed Se\nKing Me D'vybe\nStyle Pa Myel By King Me D'vybe\nKing Me D'vybe\nBinji\nChris Meddy Official\nDaily\nBig Ragz\nKAMPALA\nLitton Zama\nLady Cardiardi B\nOmukama Salica\nIkkokere\nRinigedi\nSENTE\nLitton Zama\nNdyeeno\nRiyo J\nSome More\nDan Flavour\nRemedy\nEyran Music\nLoad more",
+    "selected": "true",
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 390,
+    "trigger": "play",
+    "scroll_position": 0,
+    "observed": {
+      "first": [],
+      "second": [],
+      "dock": ""
+    },
+    "status": "blocked: no advancing playback",
+    "pause": 0
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 390,
+    "trigger": "like",
+    "scroll_position": 0,
+    "observed": "Sign in to like songs\n\nSongs you like are saved to your Favorites, so you can find them again on any device.\n\nSign in\nCreate an account\nClose",
+    "status": "passed",
+    "next_links": [
+      {
+        "text": "Sign in",
+        "href": "/account/login?__rdr=%2Fdiscover"
+      },
+      {
+        "text": "Create an account",
+        "href": "/account/register?__rdr=%2Fdiscover"
+      }
+    ],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/discover",
+    "width": 390,
+    "trigger": "more",
+    "scroll_position": 0,
+    "observed": "Play\nAdd to queue",
+    "status": "passed",
+    "next_links": [],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 390,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Search",
+        "href": "/search"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Discover",
+        "href": "/discover"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 390,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login?__rdr=%2Ftop10",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 390,
+    "trigger": "play",
+    "scroll_position": 0,
+    "observed": {
+      "first": [],
+      "second": [],
+      "dock": ""
+    },
+    "status": "blocked: no advancing playback",
+    "pause": 0
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 390,
+    "trigger": "like",
+    "scroll_position": 0,
+    "observed": "Sign in to like songs\n\nSongs you like are saved to your Favorites, so you can find them again on any device.\n\nSign in\nCreate an account\nClose",
+    "status": "passed",
+    "next_links": [
+      {
+        "text": "Sign in",
+        "href": "/account/login?__rdr=%2Ftop10"
+      },
+      {
+        "text": "Create an account",
+        "href": "/account/register?__rdr=%2Ftop10"
+      }
+    ],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/top10",
+    "width": 390,
+    "trigger": "more",
+    "scroll_position": 0,
+    "observed": "Play\nAdd to queue",
+    "status": "passed",
+    "next_links": [],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/artists",
+    "width": 390,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Search",
+        "href": "/search"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Discover",
+        "href": "/discover"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/artists",
+    "width": 390,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login?__rdr=%2Fartists",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/artists",
+    "width": 390,
+    "trigger": "load",
+    "scroll_position": 0,
+    "observed": {
+      "before": 25,
+      "after": 71
+    },
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 390,
+    "trigger": "nav",
+    "scroll_position": 0,
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Search",
+        "href": "/search"
+      },
+      {
+        "text": "Artists",
+        "href": "/artists"
+      },
+      {
+        "text": "Discover",
+        "href": "/discover"
+      }
+    ],
+    "status": "passed"
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 390,
+    "trigger": "signin",
+    "scroll_position": 0,
+    "observed": "/account/login?__rdr=%2Fgenres%2Fkadongo-kamu",
+    "status": "destination recorded; page not imported"
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 390,
+    "trigger": "play",
+    "scroll_position": 0,
+    "observed": {
+      "first": [],
+      "second": [],
+      "dock": ""
+    },
+    "status": "blocked: no advancing playback",
+    "pause": 0
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 390,
+    "trigger": "like",
+    "scroll_position": 0,
+    "observed": "Sign in to like songs\n\nSongs you like are saved to your Favorites, so you can find them again on any device.\n\nSign in\nCreate an account\nClose",
+    "status": "passed",
+    "next_links": [
+      {
+        "text": "Sign in",
+        "href": "/account/login?__rdr=%2Fgenres%2Fkadongo-kamu"
+      },
+      {
+        "text": "Create an account",
+        "href": "/account/register?__rdr=%2Fgenres%2Fkadongo-kamu"
+      }
+    ],
+    "assets": []
+  },
+  {
+    "site": "preview",
+    "route": "/genres/kadongo-kamu",
+    "width": 390,
+    "trigger": "more",
+    "scroll_position": 0,
+    "observed": "Play\nAdd to queue",
+    "status": "passed",
+    "next_links": [],
+    "assets": []
+  }
+]
